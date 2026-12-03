@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BayLoop | English Player Guide</title>
+<style>
+*{box-sizing:border-box}
+:root{color-scheme:light;--ink:#172a34;--soft:#4c606a;--paper:#f3f2eb;--surface:#fffefa;--line:#d9dcd4;--teal:#17574f}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.65 "Segoe UI",system-ui,sans-serif}
+a{color:var(--teal)}
+a:focus-visible{outline:3px solid #c78d54;outline-offset:5px}
+.container{width:min(1140px,calc(100% - 42px));margin:auto}
+header{background:#142c34;color:#fff9ed;padding:34px 0 37px}
+.kicker,.tag{font-size:.74rem;font-weight:760;letter-spacing:.16em}
+.kicker{color:#efd1a3}
+h1,h2{font-family:Georgia,"Times New Roman",serif;line-height:1.05;margin:0;font-weight:500}
+h1{font-size:clamp(3.15rem,8vw,6rem);margin:.07em 0 .16em}
+h2{font-size:clamp(2rem,4vw,3.5rem);margin:.17em 0 .26em}
+header p{max-width:52ch;font-size:1.1rem;color:#d9e4e0;margin:0 0 25px}
+.hero{display:block;width:100%;height:auto;aspect-ratio:2.45;object-fit:cover;object-position:center 57%;border:1px solid #486261}
+nav{border-bottom:1px solid var(--line);background:var(--surface)}
+nav .container{display:flex;flex-wrap:wrap;gap:10px 24px;padding:14px 0}
+nav a{text-decoration:none;font-weight:650;font-size:.9rem}
+section{padding:43px 0 46px;border-bottom:1px solid var(--line);scroll-margin-top:16px}
+.tag{color:var(--teal);display:block}
+.lead{color:var(--soft);font-size:1.08rem;margin:.1em 0 21px}
+.prose{max-width:84ch}
+.prose p,.prose ol,.prose dl{margin:0 0 17px}
+.prose ol{padding-left:1.45em}
+.prose li{padding-left:.3em;margin:8px 0}
+dt{font-weight:750;margin-top:.75em;color:var(--teal)}
+dd{margin:0 0 .75em}
+.callout{padding:13px 17px;border-left:3px solid #af794b;background:var(--surface);margin-bottom:15px}
+.callout strong{color:var(--teal);margin-right:.5em}
+table{border-collapse:collapse;width:100%;margin:16px 0 19px;background:var(--surface)}
+th,td{text-align:left;border-bottom:1px solid var(--line);padding:8px 12px;vertical-align:top}
+kbd,code{font-size:.95em}
+kbd{display:inline-block;background:#e5eae3;border:1px solid #ccd8d0;border-radius:4px;padding:0 .26em;line-height:1.32}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:24px}
+figure{background:var(--surface);border:1px solid var(--line);margin:0;break-inside:avoid}
+figure a{display:block}
+figure img{display:block;width:100%;height:auto;background:#132a33}
+figcaption{padding:10px 13px 13px}
+figcaption strong,figcaption span{display:block}
+figcaption span{font-size:.94rem;color:var(--soft)}
+#route figure{grid-column:1/-1}
+footer{padding:22px 0 39px;color:var(--soft)}
+@media(max-width:640px){.container{width:calc(100% - 30px)}.grid{grid-template-columns:1fr}section{padding:32px 0}.hero{aspect-ratio:1.7}}
+@media print{header{background:white;color:#172a34;padding:8px 0}header p,.kicker{color:#172a34}nav,footer{display:none}section{padding:16px 0}h2,dt{break-after:avoid}body{background:white}}
+</style>
+</head>
+<body>
+<header><div class="container">
+<div class="kicker">WINDOWS · ENGLISH PLAYER GUIDE</div>
+<h1>BayLoop</h1>
+<p>Controls, city services, the Peter campaign and a photographic tour of the bay.</p>
+<a href="screenshots/scenic-d-old-town-waterfront.png"><img class="hero" width="1440" height="810" src="screenshots/scenic-d-old-town-waterfront.png" alt="Old Town waterfront at sunset"></a>
+</div></header>
+<nav aria-label="Guide contents"><div class="container"><a href="#start">Quick start</a><a href="#route">Navigation</a><a href="#work">Jobs & phone</a><a href="#transit">Transport</a><a href="#explore">Explore</a><a href="#peter">Peter campaign</a><a href="#views">Gallery</a></div></nav>
+<main class="container">
+<section id="start">
+<span class="tag">01 · QUICK START</span>
+<h2>Get moving</h2>
+<p class="lead">BayLoop is a free-roam city game with several islands, a mainland metropolis and a separate five-chapter Peter campaign. The Windows build uses Chinese menus. This guide gives the English names and the Chinese labels you will see on screen.</p>
+<div class="prose"><div class="callout"><strong>Start the game</strong> Extract the entire Windows ZIP into a folder and run <code>BayLoop.exe</code>. Keep <code>BayLoop.pck</code> next to it. If the default renderer has trouble starting, open <code>BayLoop-Compatibility.cmd</code>. Choose <b>进入城市</b> (Enter City), <b>Peter 主线</b> (Peter Campaign), or <b>剧情模式</b> (Story Mode).</div>
+<table><thead><tr><th>Input</th><th>Action</th></tr></thead><tbody><tr><td><kbd>W</kbd> <kbd>A</kbd> <kbd>S</kbd> <kbd>D</kbd> or arrows</td><td>Walk or drive. A moves left and D moves right on foot.</td></tr><tr><td>Mouse · <kbd>Shift</kbd> · <kbd>Space</kbd></td><td>Look around · sprint on foot · brake while driving.</td></tr><tr><td><kbd>E</kbd> · <kbd>V</kbd></td><td>Interact or enter/leave a stopped car · switch first- and third-person view.</td></tr><tr><td><kbd>F</kbd> · <kbd>P</kbd> · <kbd>M</kbd></td><td>Jobs · phone · world map.</td></tr><tr><td><kbd>Esc</kbd> · <kbd>R</kbd></td><td>Pause or close a menu · reset to the street if stuck. Use <b>保存</b> (Save) in the pause menu.</td></tr></tbody></table>
+<p>Stand by the door of a stopped vehicle and press <kbd>E</kbd>. To leave it, brake and press <kbd>E</kbd> once it is nearly stationary. Road signs, traffic signals, guardrails, vehicles and pedestrians share the streets. At the Old Town Garage, interact near the entrance to select or purchase a car, change its paint and open the public challenge.</p></div>
+<div class="grid"><figure><a href="screenshots/01-street-life.png"><img loading="lazy" width="1440" height="810" src="screenshots/01-street-life.png" alt="Street traffic"></a><figcaption><strong>Street traffic</strong><span>Traffic lanes, sidewalks and signal-controlled streets on the mainland.</span></figcaption></figure>
+<figure><a href="screenshots/02-driving.png"><img loading="lazy" width="1440" height="810" src="screenshots/02-driving.png" alt="Third-person driving"></a><figcaption><strong>Third-person driving</strong><span>A coupe and the road ahead.</span></figcaption></figure>
+<figure><a href="screenshots/03-first-person.png"><img loading="lazy" width="1440" height="810" src="screenshots/03-first-person.png" alt="First-person view"></a><figcaption><strong>First-person view</strong><span>Press V to toggle the viewpoint.</span></figcaption></figure>
+<figure><a href="screenshots/11-garage.png"><img loading="lazy" width="1440" height="810" src="screenshots/11-garage.png" alt="Garage"></a><figcaption><strong>Garage</strong><span>Choose an owned car, purchase another model or change paint.</span></figcaption></figure></div>
+</section>
+<section id="route">
+<span class="tag">02 · NAVIGATION</span>
+<h2>Find your way</h2>
+<p class="lead">Use the city directory for landmarks and the campaign shortcut for distant Peter objectives.</p>
+<div class="prose"><ol><li>Press <kbd>M</kbd>. Search for a landmark or filter by category, then select a result or click the map to set a route.</li><li>Scroll to zoom and hold the right mouse button to pan. Use the footer to switch between the BayLoop Islands and the Yuanlan/mainland region.</li><li>With the Peter Campaign active and its destination at least 300 m away, select <b>直达主线地点</b> (Go to Story Location) in the map footer or in the Peter campaign screen. You arrive on foot outside the current venue. Walk in and play the mission.</li></ol>
+<p>The shortcut is free and optional. Step outdoors and get out of your vehicle first. Finish any passenger trip, transit wait, job, meal order, or public challenge before using it. The shortcut leaves your mission and its choices in progress. If you want a custom map pin to take priority, first pause Peter's navigation from his campaign screen.</p></div>
+<div class="grid"><figure><a href="screenshots/32-map-and-story-transfer.png"><img loading="lazy" width="1440" height="810" src="screenshots/32-map-and-story-transfer.png" alt="World map and campaign shortcut"></a><figcaption><strong>World map and campaign shortcut</strong><span>Searchable locations, region switching and the new Go to Story Location button.</span></figcaption></figure></div>
+</section>
+<section id="work">
+<span class="tag">03 · EVERYDAY LIFE</span>
+<h2>Work, order and earn</h2>
+<p class="lead">Use the phone as a customer or take jobs to earn money as a driver, courier or worker.</p>
+<div class="prose"><dl><dt>Taxi work and deliveries</dt><dd>Press <kbd>F</kbd> and accept <b>出租</b> (Taxi) or <b>外卖</b> (Delivery). For taxis, drive to the roadside markers and stop for pickup and drop-off. For delivery, collect the order at the first marker, then head to each marked recipient. Follow the foot marker when delivering on foot. The final handoff settles the fare or delivery pay automatically.</dd><dt>Contracts and city challenges</dt><dd>The jobs board also lists workplace, cargo, rescue, timed and exploration activities where available. A <b>标记</b> (Mark) entry routes you to its start. At the garage's public challenge, choose three badges you have earned and complete the marked stages.</dd><dt>Hire a car</dt><dd>Press <kbd>P</kbd>, choose <b>叫车</b> (Hire a Ride), select a local destination and compare <b>拼车</b> (Shared), <b>快车</b> (Standard) and <b>专车</b> (Premium) fares.</dd><dt>Order a meal</dt><dd>In the phone's <b>外卖</b> (Food Delivery) app, choose a meal. Wait for the courier marker and approach it on foot. Press <kbd>E</kbd> to collect the food and reduce hunger.</dd><dt>Trade shares</dt><dd>Open <b>股票</b> (Stocks) on the phone. Companies show a price and your holdings. <b>买入</b> buys a share and <b>卖出</b> sells one. Prices move with the in-game clock.</dd></dl></div>
+<div class="grid"><figure><a href="screenshots/04-phone.png"><img loading="lazy" width="1440" height="810" src="screenshots/04-phone.png" alt="City phone"></a><figcaption><strong>City phone</strong><span>The main apps for travel, jobs, food, finance and stories.</span></figcaption></figure>
+<figure><a href="screenshots/10-jobs.png"><img loading="lazy" width="1440" height="810" src="screenshots/10-jobs.png" alt="Jobs board"></a><figcaption><strong>Jobs board</strong><span>Accept nearby work or mark a starting location.</span></figcaption></figure>
+<figure><a href="screenshots/08-taxi-pickup.png"><img loading="lazy" width="1440" height="810" src="screenshots/08-taxi-pickup.png" alt="Taxi job"></a><figcaption><strong>Taxi job</strong><span>Approach the marked passenger pickup.</span></figcaption></figure>
+<figure><a href="screenshots/09-delivery-pickup.png"><img loading="lazy" width="1440" height="810" src="screenshots/09-delivery-pickup.png" alt="Delivery job"></a><figcaption><strong>Delivery job</strong><span>The first stop is the food pickup. The recipient appears on the next leg.</span></figcaption></figure>
+<figure><a href="screenshots/05-hire-a-ride.png"><img loading="lazy" width="1440" height="810" src="screenshots/05-hire-a-ride.png" alt="Ride fares"></a><figcaption><strong>Ride fares</strong><span>Compare the three ride categories for the selected destination.</span></figcaption></figure>
+<figure><a href="screenshots/06-order-food.png"><img loading="lazy" width="1440" height="810" src="screenshots/06-order-food.png" alt="Order food"></a><figcaption><strong>Order food</strong><span>Choose and pay for a meal through the phone.</span></figcaption></figure>
+<figure><a href="screenshots/07-stocks.png"><img loading="lazy" width="1440" height="810" src="screenshots/07-stocks.png" alt="Stocks"></a><figcaption><strong>Stocks</strong><span>Prices, holdings, and buy and sell controls.</span></figcaption></figure></div>
+</section>
+<section id="transit">
+<span class="tag">04 · PUBLIC TRANSPORT</span>
+<h2>Cross the city and the bay</h2>
+<p class="lead">Local services connect neighborhoods. Scheduled flights and intercity trains have their own ticketing, boarding and arrival flows.</p>
+<div class="prose"><dl><dt>Bus, metro and tram</dt><dd>Open <b>公交与换乘</b> (Transit &amp; Transfers) in the phone to find stops and plan connections. At a bus stop, press <kbd>E</kbd>, choose a line and destination, and wait. For rail transit, walk into the station and use the platform or line menu. Press <kbd>E</kbd> while actively waiting if you want to cancel.</dd><dt>Intercity trains and flights</dt><dd>From <b>火车票</b> (Train Tickets) or <b>飞机票</b> (Flight Tickets), choose departure and arrival locations. Compare departure times, operators, remaining seats and prices. <b>售罄</b> means sold out. Buy a seat, then use <b>我的车票</b> (My Tickets) to see the gate or platform and route to the origin. Eligible unboarded tickets can be refunded there.</dd><dt>Airport and rail terminal</dt><dd>Walk into the terminal. At the airport, bring a valid departing ticket through the center security passage. Follow the concourse to the assigned jet bridge. At a train station, walk along the corridor to the numbered platform. Press <kbd>E</kbd> at the correct gate or platform and wait for departure.</dd><dt>Ferries and the mainland bridge</dt><dd>At a waterfront stop, open the ferry line menu for local service. At the long-distance port, select <b>远洋渡轮</b> (Ocean Ferry) where shown, buy the ticket and board. The Yuanlan–mainland road bridge is a separate driving route. The main archipelago and Yuanlan are connected by air and sea.</dd><dt>Fly a private plane</dt><dd>At the airport counter, choose <b>购买小飞机</b> (Buy Light Plane, ¥850), then <b>驾驶自己的小飞机</b> (Fly Your Plane). <kbd>W</kbd>/<kbd>S</kbd> control throttle, <kbd>A</kbd>/<kbd>D</kbd> steer, <kbd>Space</kbd> climbs when there is enough airspeed and <kbd>Ctrl</kbd> descends. Land on a runway, stop, then press <kbd>E</kbd> to get out.</dd></dl></div>
+<div class="grid"><figure><a href="screenshots/17-transit-planner.png"><img loading="lazy" width="1440" height="810" src="screenshots/17-transit-planner.png" alt="Transit planner"></a><figcaption><strong>Transit planner</strong><span>Select a destination to plan a connection.</span></figcaption></figure>
+<figure><a href="screenshots/18-nearby-bus.png"><img loading="lazy" width="1440" height="810" src="screenshots/18-nearby-bus.png" alt="Local bus"></a><figcaption><strong>Local bus</strong><span>Choose a line at the bus-stop sign.</span></figcaption></figure>
+<figure><a href="screenshots/19-metro-platform.png"><img loading="lazy" width="1440" height="810" src="screenshots/19-metro-platform.png" alt="Metro platform"></a><figcaption><strong>Metro platform</strong><span>Walk into the station and continue to the platform.</span></figcaption></figure>
+<figure><a href="screenshots/20-tram.png"><img loading="lazy" width="1440" height="810" src="screenshots/20-tram.png" alt="Street tram"></a><figcaption><strong>Street tram</strong><span>A scheduled mainland tram line at street level.</span></figcaption></figure>
+<figure><a href="screenshots/16-train-departures.png"><img loading="lazy" width="1440" height="810" src="screenshots/16-train-departures.png" alt="Intercity timetable"></a><figcaption><strong>Intercity timetable</strong><span>Compare available departures and ticket prices.</span></figcaption></figure>
+<figure><a href="screenshots/21-high-speed-platform.png"><img loading="lazy" width="1440" height="810" src="screenshots/21-high-speed-platform.png" alt="High-speed rail platform"></a><figcaption><strong>High-speed rail platform</strong><span>Indoor concourse access to the train and tracks.</span></figcaption></figure>
+<figure><a href="screenshots/22-ferry.png"><img loading="lazy" width="1440" height="810" src="screenshots/22-ferry.png" alt="Ocean ferry"></a><figcaption><strong>Ocean ferry</strong><span>A water crossing between the regional ports.</span></figcaption></figure>
+<figure><a href="screenshots/14-flight-departures.png"><img loading="lazy" width="1440" height="810" src="screenshots/14-flight-departures.png" alt="Flight timetable"></a><figcaption><strong>Flight timetable</strong><span>Departure times, different airlines and changing availability.</span></figcaption></figure>
+<figure><a href="screenshots/15-my-tickets.png"><img loading="lazy" width="1440" height="810" src="screenshots/15-my-tickets.png" alt="My Tickets"></a><figcaption><strong>My Tickets</strong><span>Purchased departures and their gate or platform information.</span></figcaption></figure>
+<figure><a href="screenshots/23-airport-concourse.png"><img loading="lazy" width="1440" height="810" src="screenshots/23-airport-concourse.png" alt="Airport concourse"></a><figcaption><strong>Airport concourse</strong><span>Public check-in hall at the mainland airport.</span></figcaption></figure>
+<figure><a href="screenshots/24-security-corridor.png"><img loading="lazy" width="1440" height="810" src="screenshots/24-security-corridor.png" alt="Security and departures"></a><figcaption><strong>Security and departures</strong><span>Walk along the screened departures corridor.</span></figcaption></figure>
+<figure><a href="screenshots/25-jet-bridge.png"><img loading="lazy" width="1440" height="810" src="screenshots/25-jet-bridge.png" alt="Jet bridge"></a><figcaption><strong>Jet bridge</strong><span>Follow the walkway to the assigned boarding point.</span></figcaption></figure>
+<figure><a href="screenshots/26-passenger-flight.png"><img loading="lazy" width="1440" height="810" src="screenshots/26-passenger-flight.png" alt="Commercial flight"></a><figcaption><strong>Commercial flight</strong><span>The airliner during a passenger journey.</span></figcaption></figure>
+<figure><a href="screenshots/27-private-plane.png"><img loading="lazy" width="1440" height="810" src="screenshots/27-private-plane.png" alt="Private flight"></a><figcaption><strong>Private flight</strong><span>Fly a light aircraft from the airport runway.</span></figcaption></figure></div>
+</section>
+<section id="explore">
+<span class="tag">05 · EXPLORE & SURVIVE</span>
+<h2>Make the city yours</h2>
+<p class="lead">Read the signs outside buildings, find the entrances that are open, and explore between work and story missions.</p>
+<div class="prose"><dl><dt>Buildings and upper floors</dt><dd>Walk through an open entrance. At the back of many ground-floor rooms, press <kbd>E</kbd> for the venue's service, such as a purchase, meal, exhibition or shift. In taller buildings, walk up the stairs or press <kbd>E</kbd> beside the elevator and choose a floor.</dd><dt>Home, health, hunger and fatigue</dt><dd>Use the map's home category to find a residence. At a home or hotel, open the venue menu and choose to rest for one, three or six game hours. Rest reduces fatigue and restores health. Meals reduce hunger. Injuries depend on collisions and can be fatal. If you die, use the hospital recovery option.</dd><dt>Sky and weather</dt><dd>One real second advances about one in-game minute during play. Pause with <kbd>Esc</kbd>. Dawn, daylight, dusk and night change the lighting. The game draws from 15 weather conditions, with clear skies, cloud and overcast most common. Rest is the deliberate time-skip control.</dd><dt>Secrets and side stories</dt><dd>Open <b>失物与传闻</b> (Lost &amp; Rumored) for the trailheads of five multi-step mysteries, and look for 20 smaller plaques while exploring interiors. Move close to a clue and press <kbd>E</kbd>. Separate stories are available under <b>剧情模式</b> (Story Mode).</dd></dl></div>
+<div class="grid"><figure><a href="screenshots/28-home-and-rest.png"><img loading="lazy" width="1440" height="810" src="screenshots/28-home-and-rest.png" alt="Home and rest"></a><figcaption><strong>Home and rest</strong><span>Rest options and the hunger/fatigue readout.</span></figcaption></figure>
+<figure><a href="screenshots/29-stairwell.png"><img loading="lazy" width="1440" height="810" src="screenshots/29-stairwell.png" alt="Multi-storey interior"></a><figcaption><strong>Multi-storey interior</strong><span>Walk the stairwell between levels.</span></figcaption></figure>
+<figure><a href="screenshots/30-elevator.png"><img loading="lazy" width="1440" height="810" src="screenshots/30-elevator.png" alt="Elevator"></a><figcaption><strong>Elevator</strong><span>Select a floor on the elevator panel.</span></figcaption></figure>
+<figure><a href="screenshots/31-gallery.png"><img loading="lazy" width="1440" height="810" src="screenshots/31-gallery.png" alt="Gallery interior"></a><figcaption><strong>Gallery interior</strong><span>The exhibition floor inside a walk-in venue.</span></figcaption></figure>
+<figure><a href="screenshots/13-secret-leads.png"><img loading="lazy" width="1440" height="810" src="screenshots/13-secret-leads.png" alt="Mystery leads"></a><figcaption><strong>Mystery leads</strong><span>Five multi-step clue trails in the phone.</span></figcaption></figure>
+<figure><a href="screenshots/12-story-menu.png"><img loading="lazy" width="1440" height="810" src="screenshots/12-story-menu.png" alt="Story selection"></a><figcaption><strong>Story selection</strong><span>Peter's campaign and separate city stories.</span></figcaption></figure></div>
+</section>
+<section id="peter">
+<span class="tag">06 · STORY</span>
+<h2>Peter's campaign</h2>
+<p class="lead">Play five chapters with seven possible endings. This guide keeps the story outcomes spoiler-free.</p>
+<div class="prose"><ol><li>Choose <b>Peter 主线</b> (Peter Campaign), then <b>开始或继续主线</b> (Start or Continue). Follow the mission title and destination marker.</li><li>Walk into the named venue. Use <kbd>E</kbd> beside marked objects and characters. A conversation may ask you to choose a response, complete checks or compare evidence.</li><li>During the evacuation, follow the marked sequence and let the coworker catch up before confirming the next point.</li><li>Use <b>主线手记</b> (Campaign Journal) to review decisions and evidence. Earlier choices affect Nick's trust and the final review. You can pause campaign navigation if you want to roam or take another job.</li></ol>
+<p>The intended full route is around 15 hours. This is a design target. Your completion time varies with the route and how much you explore, and the campaign has not been timed end to end by a player.</p></div>
+<div class="grid"><figure><a href="screenshots/33-story-evacuation.png"><img loading="lazy" width="1440" height="810" src="screenshots/33-story-evacuation.png" alt="Live evacuation"></a><figcaption><strong>Live evacuation</strong><span>Find the coworker and escort them through the marked points.</span></figcaption></figure>
+<figure><a href="screenshots/34-story-evidence.png"><img loading="lazy" width="1440" height="810" src="screenshots/34-story-evidence.png" alt="Evidence review"></a><figcaption><strong>Evidence review</strong><span>Compare records before submitting the supported conclusion.</span></figcaption></figure>
+<figure><a href="screenshots/35-story-simulator.png"><img loading="lazy" width="1440" height="810" src="screenshots/35-story-simulator.png" alt="Final simulator"></a><figcaption><strong>Final simulator</strong><span>Read each fictional signal puzzle carefully before answering.</span></figcaption></figure></div>
+</section>
+<section id="views">
+<span class="tag">07 · PHOTO GALLERY</span>
+<h2>Around the bay</h2>
+<p class="lead">Five selected game captures. Open a photograph to view the original 1440 × 810 PNG.</p>
+
+<div class="grid"><figure><a href="screenshots/scenic-b-bridge-golden-hour.png"><img loading="lazy" width="1440" height="810" src="screenshots/scenic-b-bridge-golden-hour.png" alt="The cross-sea bridge at sunset"></a><figcaption><strong>The cross-sea bridge at sunset</strong><span>The bridge leads back toward Yuanlan, with the sun reflected across the water.</span></figcaption></figure>
+<figure><a href="screenshots/scenic-d-old-town-waterfront.png"><img loading="lazy" width="1440" height="810" src="screenshots/scenic-d-old-town-waterfront.png" alt="Old Town waterfront"></a><figcaption><strong>Old Town waterfront</strong><span>The harbor, ferry and elevated crossing seen in evening light.</span></figcaption></figure>
+<figure><a href="screenshots/scenic-h-downtown-gold.png"><img loading="lazy" width="1440" height="810" src="screenshots/scenic-h-downtown-gold.png" alt="Mainland skyline"></a><figcaption><strong>Mainland skyline</strong><span>A view across the high-rises, expressway corridors and surrounding blocks.</span></figcaption></figure>
+<figure><a href="screenshots/scenic-g-lakeside-rim.png"><img loading="lazy" width="1440" height="810" src="screenshots/scenic-g-lakeside-rim.png" alt="Lake beside the mainland"></a><figcaption><strong>Lake beside the mainland</strong><span>The urban edge from above the lakeshore.</span></figcaption></figure>
+<figure><a href="screenshots/scenic-e-rainy-city.png"><img loading="lazy" width="1440" height="810" src="screenshots/scenic-e-rainy-city.png" alt="City lights after dark"></a><figcaption><strong>City lights after dark</strong><span>Rain and lit windows over the mainland.</span></figcaption></figure></div>
+</section>
+</main>
+<footer class="container">BayLoop · Windows player guide. All images were captured in the game engine. The scenic gallery uses free-camera framing.</footer>
+</body></html>
